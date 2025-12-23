@@ -1,0 +1,110 @@
+@import "../../../core/ui/scss/variables";
+
+.banner {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 32px 0 16px 0;
+}
+
+.bannerContent {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.leftSection {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex: 1;
+  min-width: 0;
+}
+
+.backButton {
+  color: #0078d4 !important;
+  background-color: transparent !important;
+  flex-shrink: 0;
+  &:hover {
+    background-color: #f3f2f1 !important;
+  }
+  i {
+    color: #0078d4;
+    font-size: 16px;
+  }
+}
+
+.titleSection {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 500;
+  color: $blue-dark;
+}
+
+.subtitle {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #605e5c;
+}
+
+// Sección Derecha: Rol
+.rightSection {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  padding-right: 6rem;
+}
+
+.roleChip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.roleLabel,
+.roleValue {
+  font-size: 16px;
+  font-weight: 500;
+  color: $blue-dark;
+}
+
+.backButton {
+  background: transparent;
+  border: none;
+  padding: 8px;
+
+  :global(.ms-Button-flexContainer) {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+  }
+
+  &:hover {
+    background: transparent;
+    .text,
+    .icon {
+      color: $blue-secondary-hover;
+      filter: brightness(0.9);
+    }
+  }
+}
+
+.backText {
+  font-size: 16px;
+  font-weight: 400;
+  color: $blue-secondary;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+}

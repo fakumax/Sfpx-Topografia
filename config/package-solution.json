@@ -1,0 +1,21 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "demo-topografia-fmv",
+    "id": "f8b3d2a1-6c4e-4f9b-a7d5-3e1c8b2a9f4d",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "isDomainIsolated": false,
+    "features": [
+      {
+        "title": "Demo Topografía FMV",
+        "description": "Feature de la solución Demo Topografía FMV.",
+        "id": "c5d4e3f2-1a2b-3c4d-5e6f-7a8b9c0d1e2f",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/demo-topografia-fmv.sppkg"
+  }
+}

@@ -1,0 +1,273 @@
+@import "../../../../../../core/ui/scss/variables";
+
+.stack {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+.containerStack {
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 600;
+  color: $blue-dark;
+  margin: 0;
+}
+
+.buttonContainer {
+  display: flex;
+  gap: 16px;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid #edebe9;
+  justify-content: flex-start;
+  padding-left: 2rem;
+}
+
+.loadingContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.cancelButton,
+.saveButton {
+  padding: 10px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 1px solid;
+
+  &:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+.cancelButton {
+  background-color: transparent;
+  color: #005a9e;
+  border-color: #005a9e;
+
+  &:hover {
+    background-color: #f3f2f1;
+  }
+}
+
+.saveButton {
+  background-color: #005a9e;
+  color: white;
+  border-color: #005a9e;
+
+  &:hover {
+    background-color: #004578;
+  }
+}
+
+@media (max-width: 768px) {
+  .containerStack {
+    padding: 16px;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+
+  .buttonContainer {
+    flex-direction: column;
+    width: 100%;
+
+    button {
+      width: 100%;
+    }
+  }
+}
+
+.labelField {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgb(50, 49, 48);
+  padding: 5px 0px;
+}
+
+.requiredAsterisk {
+  color: #a4262c;
+  margin-left: 2px;
+  font-weight: 600;
+}
+.labelFieldContainer {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+}
+
+.errorMessage {
+  color: #a4262c;
+  font-size: 12px;
+  padding-top: 5px;
+}
+
+.labelDisabled {
+  color: #a6a6a6;
+  opacity: 1;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 5px 0px;
+}
+
+.locacionesList {
+  margin-top: 8px;
+}
+
+.emptyState {
+  padding: 24px;
+  text-align: center;
+  color: #605e5c;
+  font-style: italic;
+  background-color: #f3f2f1;
+  border-radius: 4px;
+}
+
+// Estilos para botones de acción en DetailsList (editar/eliminar)
+.iconButton {
+  color: #666;
+  &:hover {
+    color: #0078d4;
+  }
+}
+
+.iconButtonDelete {
+  color: #666;
+  &:hover {
+    color: #d00;
+  }
+}
+
+// Estilos para modo solo lectura (readOnly)
+.readOnlyField {
+  :global {
+    // Labels en gris
+    .ms-Label {
+      color: #a6a6a6;
+    }
+    // TextFields
+    .ms-TextField-fieldGroup {
+      border: none;
+      background-color: transparent;
+    }
+    .ms-TextField-field {
+      background-color: transparent;
+      color: rgb(50, 49, 48);
+      cursor: default;
+      -webkit-text-fill-color: rgb(50, 49, 48);
+      opacity: 1;
+      resize: none;
+      &::placeholder {
+        color: transparent;
+        -webkit-text-fill-color: transparent;
+      }
+      &:disabled {
+        background-color: transparent;
+        color: rgb(50, 49, 48);
+        -webkit-text-fill-color: rgb(50, 49, 48);
+        &::placeholder {
+          color: transparent;
+          -webkit-text-fill-color: transparent;
+        }
+      }
+    }
+    // Dropdowns
+    .ms-Dropdown {
+      &.is-disabled {
+        .ms-Dropdown-title {
+          background-color: transparent;
+          color: rgb(50, 49, 48);
+          border: none;
+          .ms-Dropdown-titleIsPlaceHolder {
+            color: transparent;
+          }
+        }
+      }
+      .ms-Dropdown-title {
+        border: none;
+        background-color: transparent;
+        color: rgb(50, 49, 48);
+        cursor: default;
+      }
+      .ms-Dropdown-titleIsPlaceHolder {
+        color: transparent;
+      }
+      .ms-Dropdown-caretDownWrapper {
+        display: none;
+      }
+    }
+    // PeoplePicker
+    .ms-BasePicker-text {
+      border: none;
+      background-color: transparent;
+    }
+    .ms-BasePicker-input {
+      display: none;
+    }
+    .ms-PickerPersona-container {
+      background-color: transparent;
+      .ms-Persona-primaryText {
+        color: rgb(50, 49, 48);
+      }
+    }
+    // Ocultar X de eliminar en PeoplePicker
+    .ms-PickerItem-removeButton {
+      display: none;
+    }
+    // DatePicker
+    .ms-DatePicker {
+      .ms-TextField-fieldGroup {
+        border: none;
+        background-color: transparent;
+      }
+      .ms-TextField-field {
+        background-color: transparent;
+        color: rgb(50, 49, 48);
+        -webkit-text-fill-color: rgb(50, 49, 48);
+        &:disabled {
+          background-color: transparent;
+          color: rgb(50, 49, 48);
+          -webkit-text-fill-color: rgb(50, 49, 48);
+        }
+      }
+      i {
+        display: none;
+      }
+    }
+  }
+}
+
+.readOnlyLabel {
+  color: #a6a6a6;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 5px 0px;
+}

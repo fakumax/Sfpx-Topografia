@@ -1,0 +1,119 @@
+.container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.loadingContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  min-height: 400px;
+}
+
+.buttonContainer {
+  display: flex;
+  gap: 16px;
+  // padding-top: 24px;
+  // margin-top: 32px;
+  // border-top: 1px solid #edebe9;
+  justify-content: flex-start;
+  padding-left: 2rem;
+  padding-top: 40px;
+}
+
+.labelField {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgb(50, 49, 48);
+  padding: 5px 0px;
+}
+
+.requiredAsterisk {
+  color: #a4262c;
+  margin-left: 2px;
+  font-weight: 600;
+}
+.labelFieldContainer {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+}
+
+.errorMessage {
+  color: #a4262c;
+  font-size: 12px;
+  padding-top: 5px;
+}
+
+.labelDisabled {
+  color: #a6a6a6;
+  opacity: 1;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 5px 0px;
+}
+
+.readOnlyLabel {
+  color: #a6a6a6;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 5px 0px;
+}
+
+// Estilos para modo solo lectura (readOnly)
+.readOnlyField {
+  :global {
+    // Labels en gris
+    .ms-Label {
+      color: #a6a6a6;
+    }
+    // TextFields
+    .ms-TextField-fieldGroup {
+      border: none;
+      background-color: transparent;
+    }
+    .ms-TextField-field {
+      background-color: transparent;
+      color: rgb(50, 49, 48);
+      cursor: default;
+      -webkit-text-fill-color: rgb(50, 49, 48);
+      opacity: 1;
+      resize: none;
+      &::placeholder {
+        color: transparent;
+        -webkit-text-fill-color: transparent;
+      }
+      &:disabled {
+        background-color: transparent;
+        color: rgb(50, 49, 48);
+        -webkit-text-fill-color: rgb(50, 49, 48);
+        &::placeholder {
+          color: transparent;
+          -webkit-text-fill-color: transparent;
+        }
+      }
+    }
+    // DatePicker
+    .ms-DatePicker {
+      .ms-TextField-fieldGroup {
+        border: none;
+        background-color: transparent;
+      }
+      .ms-TextField-field {
+        background-color: transparent;
+        color: rgb(50, 49, 48);
+        -webkit-text-fill-color: rgb(50, 49, 48);
+        &:disabled {
+          background-color: transparent;
+          color: rgb(50, 49, 48);
+          -webkit-text-fill-color: rgb(50, 49, 48);
+        }
+      }
+      i {
+        display: none;
+      }
+    }
+  }
+}

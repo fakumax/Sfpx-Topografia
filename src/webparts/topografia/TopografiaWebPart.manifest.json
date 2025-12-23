@@ -1,0 +1,28 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "d7c6b5a4-3e2f-1d0c-9b8a-7f6e5d4c3b2a",
+  "alias": "TopografiaWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": [
+    "SharePointWebPart",
+    "TeamsPersonalApp",
+    "TeamsTab",
+    "SharePointFullPage"
+  ],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [
+    {
+      "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+      "group": { "default": "Other" },
+      "title": { "default": "Topografia FMV" },
+      "description": { "default": "Webpart de Topografía - Demo FMV" },
+      "officeFabricIconFontName": "MapPin",
+      "properties": {
+        "description": "Topografia WebPart"
+      }
+    }
+  ]
+}

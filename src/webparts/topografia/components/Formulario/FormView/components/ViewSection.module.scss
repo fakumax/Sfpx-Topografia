@@ -1,0 +1,124 @@
+@import "../../../../../../core/ui/scss/variables";
+
+.alignTop {
+  align-items: flex-start !important;
+}
+
+.viewSection {
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.headerContent {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  align-items: center;
+  flex: 1;
+}
+
+.sectionHeader {
+  margin-bottom: 20px;
+  background: rgba($green-dark-custom, 0.1);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 2rem;
+  padding: 1rem;
+}
+
+.sectionTitle {
+  font-weight: 600;
+  color: $green-dark-custom;
+  display: block;
+  font-size: 16px;
+}
+
+.sectionSubtitle {
+  color: $green-dark-custom;
+  display: block;
+}
+
+.chevronIcon {
+  font-size: 16px;
+  background-color: $green-dark-custom;
+  transition: transform 0.2s ease;
+  color: #fff;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s ease;
+}
+
+.sectionContent {
+  padding: 0px 20px;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+}
+
+.fieldLabel {
+  font-size: 14px;
+  font-weight: 600;
+  color: #323130;
+  margin-bottom: 0;
+}
+
+.fieldValue {
+  font-size: 14px;
+  color: #605e5c;
+  padding: 0;
+  background: none;
+  border: none;
+  border-radius: 0;
+  min-height: unset;
+  display: inline;
+  align-items: center;
+}
+
+.fieldValueEmpty {
+  color: #a19f9d;
+  font-style: italic;
+}
+
+.peopleList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.personChip {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  background: #e1dfdd;
+  border-radius: 16px;
+  font-size: 12px;
+  color: #323130;
+  font-weight: 500;
+}
+
+.fullWidth {
+  grid-column: 1 / -1;
+}
+
+.gridTwoColumns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 16px;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}

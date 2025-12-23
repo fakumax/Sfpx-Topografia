@@ -1,0 +1,173 @@
+.historialPanel {
+  :global(.ms-Panel-main) {
+    width: 100% !important;
+
+    @media (min-width: 640px) {
+      width: 500px !important;
+    }
+  }
+
+  :global(.ms-Panel-content) {
+    padding: 0 24px 24px 24px !important;
+  }
+
+  :global(.ms-Panel-closeButton) {
+    color: #323130;
+    
+    &:hover {
+      background: transparent;
+      color: #015f7f;
+    }
+  }
+}
+
+.headerContainer {
+  padding: 16px 24px;
+  width: 100%;
+}
+
+.headerTitle {
+  font-size: 20px;
+  font-weight: 400;
+  color: #015f7f;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.timelineContainer {
+  display: flex;
+  flex-direction: column;
+  padding-top: 8px;
+}
+
+.timelineItem {
+  display: flex;
+  position: relative;
+  min-height: 120px;
+  
+  &:last-child {
+    min-height: auto;
+    
+    .timelineConnector {
+      display: none;
+    }
+  }
+}
+
+.timelineLine {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 24px;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.timelineDot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #015f7f;
+  z-index: 1;
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.timelineConnector {
+  width: 2px;
+  flex-grow: 1;
+  background-color: #015f7f;
+  margin-top: 4px;
+}
+
+.timelineContent {
+  flex: 1;
+  padding-left: 16px;
+  padding-bottom: 24px;
+}
+
+.actionTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: #015f7f;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.userInfo {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #e1dfdd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.avatarInitials {
+  font-size: 14px;
+  font-weight: 600;
+  color: #605e5c;
+}
+
+.userDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.userName {
+  font-size: 13px;
+  font-weight: 600;
+  color: #323130;
+  line-height: 1.3;
+}
+
+.userType {
+  font-weight: 400;
+  color: #605e5c;
+}
+
+.userRole {
+  font-size: 12px;
+  font-weight: 600;
+  color: #323130;
+}
+
+.dateInfo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  color: #605e5c;
+  font-size: 13px;
+}
+
+.calendarIcon {
+  font-size: 14px;
+  color: #605e5c;
+}
+
+.commentInfo {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: #605e5c;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.commentIcon {
+  font-size: 14px;
+  color: #605e5c;
+  margin-top: 2px;
+  flex-shrink: 0;
+}

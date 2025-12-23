@@ -1,0 +1,28 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "template-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/template/TemplateWebPart.js",
+          "manifest": "./src/webparts/template/TemplateWebPart.manifest.json"
+        }
+      ]
+    },
+    "topografia-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/topografia/TopografiaWebPart.js",
+          "manifest": "./src/webparts/topografia/TopografiaWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "TemplateWebPartStrings": "lib/webparts/template/loc/{locale}.js",
+    "TopografiaWebPartStrings": "lib/webparts/topografia/loc/{locale}.js",
+    "ControlStrings": "node_modules/@pnp/spfx-controls-react/lib/loc/{locale}.js"
+  }
+}

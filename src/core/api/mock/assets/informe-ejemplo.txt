@@ -1,0 +1,39 @@
+INFORME TOPOGRÁFICO DE EJEMPLO
+==============================
+
+PROYECTO: Relevamiento de Terreno - Demo
+FECHA: 23/12/2025
+ELABORADO POR: Equipo de Topografía Demo
+
+RESUMEN EJECUTIVO
+-----------------
+Este es un archivo de ejemplo para demostración del sistema de gestión
+de solicitudes topográficas. Los datos contenidos son ficticios y se
+utilizan únicamente con fines de testing y demo.
+
+DATOS DEL RELEVAMIENTO
+----------------------
+Coordenadas de referencia (WGS84):
+- Punto 1: -38.9516° S, -68.0591° W
+- Punto 2: -38.9520° S, -68.0595° W
+- Punto 3: -38.9518° S, -68.0588° W
+
+Área relevada: 2.5 hectáreas
+Precisión: ±0.02m
+Método: GPS diferencial RTK
+
+OBSERVACIONES
+-------------
+- Terreno con pendiente suave hacia el noroeste
+- Sin obstáculos significativos
+- Acceso vehicular disponible
+
+ANEXOS
+------
+- Planimetría general (PDF)
+- Modelo digital de elevación (DWG)
+- Puntos de control (CSV)
+
+---
+Este documento es parte del sistema de demo.
+No contiene información real de proyectos.

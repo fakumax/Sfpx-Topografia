@@ -1,0 +1,68 @@
+@import "../../../../../../core/ui/scss/variables";
+
+.formSection {
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.sectionHeader {
+  margin-bottom: 20px;
+  background: rgba($green-dark-custom, 0.1);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 2rem;
+  padding: 1rem;
+}
+
+.sectionTitle {
+  font-weight: 600;
+  color: $green-dark-custom;
+  display: block;
+  font-size: 16px;
+}
+
+.sectionSubtitle {
+  color: $green-dark-custom;
+  display: block;
+}
+
+.sectionContent {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+
+  @media (max-width: 1200px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+  }
+
+  // Clase para elementos que ocupan todo el ancho
+  :global(.fullWidth) {
+    grid-column: span 4;
+
+    @media (max-width: 1200px) {
+      grid-column: span 2;
+    }
+
+    @media (max-width: 768px) {
+      grid-column: span 1;
+    }
+  }
+
+  // Clase para elementos que ocupan 2 columnas
+  :global(.halfWidth) {
+    grid-column: span 2;
+
+    @media (max-width: 1200px) {
+      grid-column: span 2;
+    }
+
+    @media (max-width: 768px) {
+      grid-column: span 1;
+    }
+  }
+}

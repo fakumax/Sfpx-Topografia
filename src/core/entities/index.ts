@@ -1,0 +1,9 @@
+export { default as BaseEntity } from './BaseEntity';
+export { default as Item } from './Item';
+export { default as Solicitud } from './Solicitud';
+export { default as HistorialSolicitud } from './HistorialSolicitud';
+export { default as Sector } from './Sector';
+export { default as ZonaBloque } from './ZonaBloque';
+export { default as TipoServicio } from './TipoServicio';
+export { default as ServicioSolicitado } from './ServicioSolicitado';
+export { default as User } from './User';
