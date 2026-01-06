@@ -3,7 +3,7 @@
   "solution": {
     "name": "demo-topografia-fmv",
     "id": "f8b3d2a1-6c4e-4f9b-a7d5-3e1c8b2a9f4d",
-    "version": "1.0.0.0",
+    "version": "1.0.0.1",
     "includeClientSideAssets": true,
     "isDomainIsolated": false,
     "features": [
