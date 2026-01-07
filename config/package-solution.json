@@ -3,8 +3,9 @@
   "solution": {
     "name": "demo-topografia-fmv",
     "id": "f8b3d2a1-6c4e-4f9b-a7d5-3e1c8b2a9f4d",
-    "version": "1.0.0.1",
+    "version": "1.0.0.2",
     "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
     "isDomainIsolated": false,
     "features": [
       {

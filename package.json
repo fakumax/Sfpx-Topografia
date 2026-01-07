@@ -12,7 +12,7 @@
     "test": "gulp test",
     "local": "gulp serve",
     "dev": "set NODE_NO_HTTP2=1 && set NODE_ENV=production && gulp serve --nobrowser && gulp clean",
-    "p-prdo": "gulp bundle --ship && gulp package-solution --ship"
+    "prod": "gulp bundle --ship && gulp package-solution --ship"
   },
   "dependencies": {
     "@fluentui/react": "^8.106.4",
